@@ -87,7 +87,11 @@ setup("snacks", {
 })
 
 -- https://github.com/nvim-lualine/lualine.nvim
-setup("lualine")
+setup("lualine", {
+    options = {
+        section_separators = { left = '', right = ''},
+    }
+})
 
 -- https://github.com/MeanderingProgrammer/render-markdown.nvim#setup
 setup('render-markdown', {
@@ -174,6 +178,9 @@ local lsp_config = {
                 -- fallbackFlags = { '-std=c++17' },
             },
         },
+    },
+    golangci_lint_ls = {
+        enable = true,
     },
     gopls = {
         enable = true,
